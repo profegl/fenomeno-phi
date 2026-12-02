@@ -22,13 +22,13 @@ export default function Navbar({ onEventosClick }: Props) {
       <ul className={`nav-links ${open ? "active" : ""}`}>
         
         <li>
-          <a href="#inicio" onClick={() => setOpen(false)}>
+          <a href="/#inicio" onClick={() => setOpen(false)}>
             Inicio
           </a>
         </li>
 
         <li>
-          <a href="#sobre" onClick={() => setOpen(false)}>
+          <a href="/#sobre" onClick={() => setOpen(false)}>
             Sobre
           </a>
         </li>
@@ -38,13 +38,13 @@ export default function Navbar({ onEventosClick }: Props) {
         </li>
 
         <li>
-          <a href="#galeria" onClick={() => setOpen(false)}>
+          <a href="/#galeria" onClick={() => setOpen(false)}>
             Galería
           </a>
         </li>
 
         <li>
-          <a href="#cursos" onClick={() => setOpen(false)}>
+          <a href="/#cursos" onClick={() => setOpen(false)}>
             Cursos
           </a>
         </li>

@@ -1,7 +1,6 @@
 export default function Courses() {
   return (
     <section className="courses" id="cursos">
-
       <p className="courses-label">PROGRAMAS</p>
 
       <h2 className="courses-title">
@@ -14,100 +13,74 @@ export default function Courses() {
       </p>
 
       <div className="courses-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        {/* CARD DESTACADA A LO LARGO (ESCUELITA DE VERANO) */}
+<div
+  style={{ maxWidth: '100%', width: '100%' }}
+  className="course-card col-span-full flex flex-col md:flex-row overflow-hidden mb-2"
+>
+  <div
+    style={{ width: '100%' }}
+    className="course-top blue md:w-1/3 md:shrink-0 flex flex-col justify-between"
+  >
+    <div className="flex items-center justify-between">
+      <div className="course-icon">🤖</div>
+      <span className="age-badge">7-15 años</span>
+    </div>
+    {/* Título agrandado */}
+    <h3 className="mt-4 text-2xl sm:text-3xl font-bold leading-snug text-center">
+      Escuelita de robótica de verano
+    </h3>
+  </div>
 
-        {/* CARD 1 
-        <div className="course-card">
-          <div className="course-top blue">
-            <div className="course-icon">🤖</div>
-            <span className="age-badge">7-9 años</span>
-            <h3>Pequeños Inventores</h3>
-          </div>
+  <div
+    style={{ width: '100%' }}
+    className="course-body md:w-2/3 flex flex-col md:flex-row items-center justify-center gap-6"
+  >
+    {/* Columna izquierda: bajada grande + resto del texto centrado */}
+    <div className="flex-1 flex flex-col items-center text-center justify-center w-full space-y-4">
+      {/* Bajada agrandada */}
+      <p className="text-lg sm:text-xl font-medium leading-relaxed max-w-xl">
+        Vení a divertirte aprendiendo programación, robótica e IA.
+      </p>
 
-          <div className="course-body">
-            <p>
-              Introducción al mundo de la robótica con bloques de construcción
-              y programación visual.
-            </p>
+      <div className="tags justify-center">
+        <span>Robótica</span>
+        <span>Programación</span>
+        <span>STEAM</span>
+      </div>
 
-            <div className="tags">
-              <span>Robótica</span>
-              <span>Programación visual</span>
-              <span>Lógica</span>
-            </div>
+      <div className="course-info justify-center">
+        <span>⏱ ENERO - FEBRERO</span>
+        <span>🌐 Presencial - Casa Suiza - Barrio General Paz</span>
+      </div>
 
-            <div className="course-info">
-              <span>⏱ 3 meses</span>
-              <span>🌐 Virtual</span>
-            </div>
+      <a
+        href="https://wa.me/5493517583698"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="btn-gradient blue-btn text-center inline-block mt-2"
+      >
+        Más información
+      </a>
+    </div>
 
-            <button className="btn-gradient blue-btn">
-              Más información
-            </button>
-          </div>
-        </div>
+    {/* Columna derecha: video */}
+    <div className="w-full md:w-64 lg:w-80 shrink-0">
+      <video
+        src="/assets/img/escuelita.mp4"
+        controls
+        autoPlay
+        muted
+        loop
+        playsInline
+        className="w-full rounded-xl object-cover max-h-64"
+      />
+    </div>
+  </div>
+</div>
 
-        CARD 2 
-        <div className="course-card">
-          <div className="course-top purple">
-            <div className="course-icon">💻</div>
-            <span className="age-badge">10-13 años</span>
-            <h3>Creadores Digitales</h3>
-          </div>
-
-          <div className="course-body">
-            <p>
-              Programación con Scratch y Python básico.
-              Desarrollo de videojuegos y robótica con Arduino.
-            </p>
-
-            <div className="tags">
-              <span>Scratch</span>
-              <span>Python básico</span>
-              <span>Arduino</span>
-            </div>
-
-            <div className="course-info">
-              <span>⏱ 4 meses</span>
-              <span>🌐 Online</span>
-            </div>
-
-            <button className="btn-gradient purple-btn">
-              Más información
-            </button>
-          </div>
-        </div>
-
-         CARD 3 
-        <div className="course-card">
-          <div className="course-top pink">
-            <div className="course-icon">🧠</div>
-            <span className="age-badge">14-17 años</span>
-            <h3>Futuros Innovadores</h3>
-          </div>
-
-          <div className="course-body">
-            <p>
-              Programación avanzada, inteligencia artificial y
-              machine learning con proyectos reales.
-            </p>
-
-            <div className="tags">
-              <span>Python</span>
-              <span>Machine Learning</span>
-              <span>IA</span>
-            </div>
-
-            <div className="course-info">
-              <span>⏱ 6 meses</span>
-              <span>🌐 Online</span>
-            </div>
-
-            <button className="btn-gradient pink-btn">
-              Más información
-            </button>
-          </div>
-        </div>*/}
-
+        {/* CARD 1: TALLER DE ROBÓTICA ONLINE */}
         <div className="course-card">
           <div className="course-top pink-btn">
             <div className="course-icon">🤖 🦾</div>
@@ -128,17 +101,21 @@ export default function Courses() {
             </div>
 
             <div className="course-info">
-              
-              <video src="./assets/img/tALLER Robótica kids (2).mp4" autoPlay loop  muted playsInline></video>
+              <img src="/assets/img/online.jpg" alt="Taller de Robótica Online" />
             </div>
 
-            <button className="btn-gradient pink-btn"><a href="https://web.whatsapp.com/35175836987">
-              Más información</a>
-            </button>
+            <a
+              href="https://wa.me/5493517583698"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-gradient pink-btn text-center block"
+            >
+              Más información
+            </a>
           </div>
         </div>
 
-        {/* CARD 2 */}
+        {/* CARD 2: PROGRAMACIÓN WEB */}
         <div className="course-card">
           <div className="course-top purple">
             <div className="course-icon">💻 👩🏻‍💻</div>
@@ -148,27 +125,31 @@ export default function Courses() {
 
           <div className="course-body">
             <p>
-              Programación de paginas web con html, css y js. Paginas estáticas y animaciones. Github y deploy. Práctica con ejemplos. 
+              Programación de páginas web con HTML, CSS y JS. Páginas estáticas y animaciones. GitHub y deploy. Práctica con ejemplos.
             </p>
 
             <div className="tags">
               <span>HTML</span>
               <span>CSS</span>
               <span>JAVASCRIPT</span>
-              
             </div>
 
             <div className="course-info">
-              <video src="./assets/img/tALLER Robótica kids (1).mp4" autoPlay loop  muted playsInline></video>
+              <img src="/assets/img/web.jpg" alt="Programación Web para principiantes" />
             </div>
 
-            <button className="btn-gradient purple-btn"> <a href="https://web.whatsapp.com/35175836987">
-              Más información</a>
-            </button>
+            <a
+              href="https://wa.me/5493517583698"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-gradient purple-btn text-center block"
+            >
+              Más información
+            </a>
           </div>
         </div>
 
-        {/* CARD 3 */}
+        {/* CARD 3: CHARLA DOCENTES */}
         <div className="course-card">
           <div className="course-top blue">
             <div className="course-icon">🧠</div>
@@ -178,8 +159,8 @@ export default function Courses() {
 
           <div className="course-body">
             <p>
-              Exposición  y charla sobre el uso de la robótica en el aula. Implemetación de un proyecto interdisciplinas: 
-              Lengua y Tecnología
+              Exposición y charla sobre el uso de la robótica en el aula. Implementación de un proyecto interdisciplinas:
+              Lengua y Tecnología.
             </p>
 
             <div className="tags">
@@ -189,13 +170,17 @@ export default function Courses() {
             </div>
 
             <div className="course-info">
-              
-              <img src=".\assets\img\phi_6.jpg"></img>
+              <img src="/assets/img/phi_6.jpg" alt="Charla Robótica en el aula" />
             </div>
 
-            <button className="btn-gradient blue"><a href="https://web.whatsapp.com/35175836987">
-              PRÓXIMAMENTE</a>
-            </button>
+            <a
+              href="https://wa.me/5493517583698"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-gradient blue text-center block"
+            >
+              PRÓXIMAMENTE
+            </a>
           </div>
         </div>
 
