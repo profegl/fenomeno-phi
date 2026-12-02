@@ -34,6 +34,10 @@ export default function Navbar({ onEventosClick }: Props) {
         </li>
 
         <li>
+         <a href="/adviento">🎄 Adviento</a> 
+        </li>
+
+        <li>
           <a href="#galeria" onClick={() => setOpen(false)}>
             Galería
           </a>
@@ -44,6 +48,7 @@ export default function Navbar({ onEventosClick }: Props) {
             Cursos
           </a>
         </li>
+        
 
         {/* EVENTOS (BOTÓN) 
         <li>

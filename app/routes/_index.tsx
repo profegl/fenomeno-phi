@@ -7,6 +7,7 @@ import Courses from "../components/Courses";
 import Gallery from "~/components/Gallery";
 import Contact from "~/components/Contact";
 import Footer from "~/components/Footer";
+import CalendarioAdviento from "~/components/Calendario";
 /*import Eventos from "~/components/Eventos";*/
 
 export default function Home() {
@@ -19,6 +20,7 @@ export default function Home() {
 
       <Hero />
       <About />
+      {/*<CalendarioAdviento/>*/}
       <Gallery />
       <Courses />
       {/*<Contact />*/}
