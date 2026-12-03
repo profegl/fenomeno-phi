@@ -12,7 +12,7 @@ interface RecursoAdviento {
 const RECURSOS_ADVIENTO: RecursoAdviento[] = [
   { dia: 1, tipo: 'Simulador', icono: '⚡', titulo: 'Encendé tu primer LED virtual', descripcion: 'Armá un circuito básico sin quemar nada (solo presioná en simular y en iniciar simulación).', url: 'https://www.tinkercad.com/things/hOJqHVSjGyd-encender-y-apagar-un-led-con-arduino' },
   { dia: 2, tipo: 'Juego', icono: '🕹️', titulo: 'Laberinto lógico', descripcion: 'Ayudá a la personita a salir usando bloques.', url: 'https://blockly.games/maze?lang=es' },
-  { dia: 3, tipo: 'Desafío', icono: '📄', titulo: 'Astronauta a la deriva', descripcion: 'Ayudá al pequeño astronauta a llegar a su base', url: 'https://blockly.games/maze?lang=es&level=10&skin=1' },
+  { dia: 3, tipo: 'Desafío', icono: '📄', titulo: 'Pajarito en apuros', descripcion: 'Ayudá al pequeño pajarito a llegar a su nido', url: 'https://blockly.games/bird?lang=es&level=1' },
   { dia: 4, tipo: 'Música', icono: '🎵', titulo: 'Música con Google', descripcion: 'Probá este piano virtual y crea tu música.', url: 'https://musiclab.chromeexperiments.com/Shared-Piano/#NbF37YBG7' },
   { dia: 5, tipo: 'Video', icono: '🎬', titulo: '¿Qué es programar?', descripcion: 'Video corto para entender que es programar (de paso practicas inglés)', url: 'https://youtu.be/8NEzQBGQVzk?si=HzPZb2d6ZwpombeX' },
   { dia: 6, tipo: 'Simulador', icono: '🤖', titulo: 'Tu primer código en Micro:bit', descripcion: 'Programá un corazón latiendo en pantalla.', url: 'https://makecode.microbit.org/' },
