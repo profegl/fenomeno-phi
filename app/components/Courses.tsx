@@ -105,7 +105,7 @@ export default function Courses() {
             </div>
 
             <a
-              href="https://wa.me/5493517583698"
+              href="https://wa.me/5493517583697"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-gradient pink-btn text-center block"
@@ -139,7 +139,7 @@ export default function Courses() {
             </div>
 
             <a
-              href="https://wa.me/5493517583698"
+              href="https://wa.me/5493517583697"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-gradient purple-btn text-center block"
@@ -174,7 +174,7 @@ export default function Courses() {
             </div>
 
             <a
-              href="https://wa.me/5493517583698"
+              href="https://wa.me/5493517583697"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-gradient blue text-center block"
