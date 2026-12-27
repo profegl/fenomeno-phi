@@ -520,6 +520,11 @@ width: 150px;
   cursor: pointer;
 }
 
+#escuela{
+  height:60%;
+  width: 60%;
+}
+
 .nav-links a {
   text-decoration: none;
   color: white;

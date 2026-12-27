@@ -76,7 +76,7 @@ export default function Courses() {
         playsInline
         className="w-full rounded-xl object-cover max-h-64"
       />*/}
-      <img src="/assets/img/banner-whatsapp-escuelita.png"></img>
+      <img id="escuela" src="/assets/img/banner-whatsapp-escuelita.png"></img>
     </div>
   </div>
 </div>
