@@ -51,8 +51,8 @@ export default function Courses() {
       </div>
 
       <div className="course-info justify-center">
-        <span>⏱ ENERO - FEBRERO</span>
-        <span>🌐 Presencial - Casa Suiza - Barrio General Paz</span>
+        <span>⏱ ENERO - FEBRERO, comenzamos el 9/1. Sábados de 17 a 19hs</span>
+        <span>🌐 Presencial - Casa Suiza - David Luque 42, Barrio General Paz</span>
       </div>
 
       <a
@@ -67,7 +67,7 @@ export default function Courses() {
 
     {/* Columna derecha: video */}
     <div className="w-full md:w-64 lg:w-80 shrink-0">
-      <video
+      {/*<video
         src="/assets/img/escuelita.mp4"
         controls
         autoPlay
@@ -75,7 +75,8 @@ export default function Courses() {
         loop
         playsInline
         className="w-full rounded-xl object-cover max-h-64"
-      />
+      />*/}
+      <img src="/assets/img/banner-whatsapp-escuelita.png"></img>
     </div>
   </div>
 </div>
