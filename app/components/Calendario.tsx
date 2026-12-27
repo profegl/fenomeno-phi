@@ -30,10 +30,10 @@ const RECURSOS_ADVIENTO: RecursoAdviento[] = [
   { dia: 18, tipo: 'Video', icono: '🎬', titulo: 'Aprender de los errores', descripcion: 'Te invitamos a ver este breve video: Beta está en su taller probando y probando. Pero nada funciona. Y la frustración va creciendo. 🛩️', url: 'https://youtu.be/1lSVrx2Misk?si=cn307aGRt7pGiDgq' },
   { dia: 19, tipo: 'Aventura', icono: '🌡️', titulo: 'Programá una aventura', descripcion: 'Programá una aventura paso a paso en makecode Arcade.', url: 'https://arcade.makecode.com/--skillmap#adventure' },
   { dia: 20, tipo: 'Desafío', icono: '📄', titulo: 'Pequeño robot', descripcion: 'Un robot simple, te animas a armarlo?', url: 'https://youtu.be/e4fZhCveKUw?si=rJrZb1DSI5eU8cww' },
-  { dia: 21, tipo: 'Juego', icono: '🏆', titulo: 'Trivia Tecnológica', descripcion: 'Poné a prueba cuánto sabés de robótica.', url: 'https://scratch.mit.edu/' },
+  { dia: 21, tipo: 'Juego', icono: '🏆', titulo: 'Trivia Tecnológica', descripcion: 'Poné a prueba cuánto sabés de robótica.', url: 'https://es.educaplay.com/recursos-educativos/26299610-trivia_tecnologica.html' },
   { dia: 22, tipo: 'IA', icono: '🖌️', titulo: 'Arte + Inteligencia Artificial', descripcion: 'Explorá cómo la IA interpreta dibujos.', url: 'https://quickdraw.withgoogle.com/' },
-  { dia: 23, tipo: 'Video', icono: '🎬', titulo: 'Mensaje especial de Fenómeno Phi', descripcion: '¡Un saludo antes de Nochebuena!', url: 'https://www.youtube.com/' },
-  { dia: 24, tipo: 'Sorpresa', icono: '🎁', titulo: 'Diploma + Regalo Navideño', descripcion: 'Descargá tu certificado de Creador Tech.', url: 'https://drive.google.com/' },
+  { dia: 23, tipo: 'Video', icono: '🎬', titulo: 'Ayudá al Pinguino a recolectar regalos', descripcion: '¡No te caigas del hielo!', url: 'https://santatracker.google.com/penguindash.html' },
+  { dia: 24, tipo: 'LLegó Navidad!', icono: '🎁', titulo: '¡Felices fiestas!', descripcion: 'Deseamos que pases una fiestas con mucho paz y amor. Te invitamos a conocer los cursos disponibles para 2027', url: 'https://fenomeno-phi.vercel.app/#cursos' },
 ];
 
 function EstrellaFugaz({ espejo = false }: { espejo?: boolean }) {
