@@ -55,6 +55,8 @@ export default function Courses() {
         <span>🌐 Presencial - Casa Suiza - David Luque 42, Barrio General Paz</span>
       </div>
 
+      <img id="escuela" src="/assets/img/banner-whatsapp-escuelita.png"></img>
+
       <a
         href="https://wa.me/5493517583697"
         target="_blank"
@@ -76,7 +78,7 @@ export default function Courses() {
         playsInline
         className="w-full rounded-xl object-cover max-h-64"
       />*/}
-      <img id="escuela" src="/assets/img/banner-whatsapp-escuelita.png"></img>
+      
     </div>
   </div>
 </div>
